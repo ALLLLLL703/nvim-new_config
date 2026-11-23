@@ -7,7 +7,9 @@ return {
 		url = "https://github.com/MeanderingProgrammer/render-markdown.nvim",
 	},
 	{
-		url = "https://github.com/iamcco/markdown-preview.nvim",
+		-- url = "https://github.com/iamcco/markdown-preview.nvim",
+		url = "https://github.com/ALLLLLL703/markdown-preview.nvim",
+		branch = "fix/preview-reload-and-reopen",
 		cmd = { "MarkdownPreviewToggle", "MarkdownPreview", "MarkdownPreviewStop" },
 		ft = { "markdown" },
 		-- The interactive installer opens a terminal window, so a headless install would skip it.
