@@ -12,7 +12,7 @@ return {
 
 		url = "https://github.com/saecki/crates.nvim",
 	},
-	{
-		url = "https://github.com/cordx56/rustowl",
-	},
+	-- {
+	-- 	url = "https://github.com/cordx56/rustowl",
+	-- },
 }

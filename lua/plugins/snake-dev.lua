@@ -1,0 +1,35 @@
+--- Local working copy of snake.nvim, loaded straight from the source directory.
+---
+--- `dir` plugins are not downloadable: lazy treats the path as the plugin and never
+--- touches the lockfile. `cmd` keeps it out of the startup path — the stub exists
+--- immediately and the plugin loads the first time `:Snake` runs.
+---
+--- No `keys` entry on purpose: lazy resolves `<leader>` when the spec is set up, and this
+--- config assigns `vim.g.mapleader` *after* `require("lazy").setup()`, so a `<leader>` key
+--- here would bake in the default `\`. Put the toggle in `lua/keymaps/` instead, which runs
+--- after the leader is known.
+---@type LazySpec
+return {
+	-- {
+	-- 	dir = "/home/sanae/CodeProject/luaPro/nvim-plug/snake.nvim",
+	-- 	name = "snake.nvim",
+	-- 	cmd = { "Snake" },
+	-- 	config = function()
+	-- 		require("snake").setup({
+	-- 			ui_config = {
+	-- 				preset = "float",
+	-- 				-- Percentages of the editor: the board scales with the terminal instead of
+	-- 				-- being pinned to one screen. Integers are exact cell counts.
+	-- 				win_config = { width = "85%", height = "80%", border = "rounded" },
+	-- 			},
+	-- 			game_config = {
+	-- 				speed_ms = 120,
+	-- 				wrap = false,
+	-- 				-- Blank empty cells (the default). Use "·" for a visible grid.
+	-- 				glyphs = { empty = " " },
+	-- 				log_level = "warn",
+	-- 			},
+	-- 		})
+	-- 	end,
+	-- },
+}

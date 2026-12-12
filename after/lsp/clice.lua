@@ -24,7 +24,7 @@ local clice = {
 	},
 
 	cmd = {
-		"clice",
+		"/home/sanae/CodeProject/cppPro/lsp/clice/build/RelWithDebInfo/bin/clice",
 		"serve",
 	},
 }

@@ -1,0 +1,34 @@
+{
+	"$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
+	"workspace": {
+		"library": [
+			"/usr/share/nvim/runtime/lua",
+			"/home/sanae/.config/nvim/lua",
+			"/home/sanae/.local/share/nvim/lazy/which-key.nvim/lua/",
+			"/home/sanae/.local/share/nvim/lazy/snacks.nvim/lua/",
+			"/home/sanae/.local/share/nvim/lazy/noice.nvim/lua/",
+			"/home/sanae/.local/share/nvim/lazy/blink.cmp/lua/",
+			"/home/sanae/.local/share/nvim/lazy/Comment.nvim/lua/",
+			"/home/sanae/.local/share/nvim/lazy/lazy.nvim/lua/",
+			"/home/sanae/.local/share/nvim/lazy/nvim-lspconfig/lua/",
+			"${3rd}/luassert/library"
+		],
+		"ignoreDir": [
+			"/home/sanae/.local/share/nvim/lazy/mason.nvim/lua/mason/ui/components/",
+			"/home/sanae/.local/share/nvim/lazy/noice.nvim/lua/telescope/"
+		]
+	},
+	"diagnostics.globals": [
+		"local",
+		"str",
+		"safe_require"
+	],
+	"runtime": {
+		"version": "LuaJIT",
+		"special": {
+			"safe_require": "require"
+		},
+		"pathStrict": true
+	},
+	"completion.autoRequire": false
+}

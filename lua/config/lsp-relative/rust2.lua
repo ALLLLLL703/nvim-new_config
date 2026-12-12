@@ -1,2 +1,2 @@
 require("crates").setup()
-require("rustowl").setup()
+-- require("rustowl").setup()

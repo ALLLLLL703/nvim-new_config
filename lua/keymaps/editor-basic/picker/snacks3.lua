@@ -57,6 +57,11 @@ vim.keymap.set("n", "<leader>ssz", function()
 	Snacks.picker.zoxide()
 end, { silent = true, desc = "Search Zoxide" })
 
+vim.keymap.set("n", "<leader>ft", function()
+	---@diagnostic disable-next-line: undefined-field
+	Snacks.picker.todo_comments()
+end)
+
 vim.keymap.set({ "n", "t" }, "<c-/>", function()
 	---@type snacks.terminal.Opts
 	local opts = {}

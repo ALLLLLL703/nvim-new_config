@@ -34,6 +34,12 @@ require("transparent").setup({
 		"TabLineSel",
 		"WinBar",
 		"WinBarNC",
+		"NeoTreeNormal",
+		"NeoTreeNormalNC",
+		"NormalFloat",
+		"TerminalNormal",
+		"HoverNormal",
+		"RenderMarkdownCode",
 	},
 	-- table|function: additional groups that should be cleared
 	-- bufferline has 60+ groups and derives their backgrounds from the basic groups, so resolve
