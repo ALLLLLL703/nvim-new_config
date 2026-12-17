@@ -147,11 +147,14 @@ function M.sync_servers()
 	local source = read_json(source_path)
 	local catalog = source and (source.mcpServers or source.servers)
 	if type(catalog) ~= "table" then
-		vim.notify(
-			"avante/mcp: cannot read a server catalog from " .. source_path,
-			vim.log.levels.WARN,
-			{ title = "avante" }
-		)
+		-- Deliver the warning after the startup UI can display it without a hit-enter prompt.
+		vim.schedule(function()
+			vim.notify(
+				"avante/mcp: cannot read a server catalog from " .. source_path,
+				vim.log.levels.WARN,
+				{ title = "avante" }
+			)
+		end)
 		return false
 	end
 
